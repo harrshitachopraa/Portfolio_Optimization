@@ -150,7 +150,7 @@ Portfolio-Optimization/
 ├── Final Capstone Project.ipynb
 ├── Amazon.csv
 ├── README.md
-└── requirements.txt
+
 ```
 
 ---
